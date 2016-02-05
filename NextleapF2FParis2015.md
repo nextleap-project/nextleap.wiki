@@ -23,6 +23,6 @@
 + **1:00 - 2:30** Lunch
 + **2:30-4:30** Coding and Community-Building *Holger*
 + **4:30-5:00** Break
-+ **5:00-6:00** Net Rights, Dissemination Plans and Policy/Philosophy *Harry and Paul-Emile*
++ **5:00-6:00** Net Rights, Dissemination Plans and Policy/Philosophy *Harry and Paul-Emile, with Advisory Board invited*
 + **6:00-6:30** Next steps 
 
