@@ -6,7 +6,7 @@
 
 + **9:30 AM - 10:30** AM Introductions and current research
 + **10:30 - 11:00 AM** Break
-+ **11:00 AM - 12:00** Noon Overview of NEXTLEAP project and goals *Harry*
++ **11:00 AM - 12:00** Overview of NEXTLEAP project and goals *Harry*
 + **12:00 AM - 1:00** Website and Project Infrastructure: Github, Slack, LaTex, Logo, etc. *Vincent and Yves-Marie*
 + **1:00 - 2:30** Lunch *Optional Q&A in infrastructure*
 + **2:30-4:30** Interdisciplinary Vocabulary *George*
