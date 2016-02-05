@@ -1,7 +1,7 @@
 
 # NEXTLEAP Telecon Feb 7th
 
-## Financial Details## 
+## Financial Details 
 
 * Any questions re EC rules, pre-payments, and hiring
 
