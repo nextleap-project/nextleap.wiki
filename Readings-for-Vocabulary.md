@@ -3,31 +3,23 @@ These readings are listed by discipline and are typically listed from 'least tec
 
 ## Philosophy and Politics:
 
-Tim Berners-Lee and Edward Snowden
-Here's how we take back the Internet
-ttps://www.ted.com/talks/edward_snowden_here_s_how_we_take_back_the_internet
+* Tim Berners-Lee and Edward Snowden (2013) _Here's how we take back the Internet_ https://www.ted.com/talks/edward_snowden_here_s_how_we_take_back_the_internet
 
-Bernard Stiegler
-The Most Precious Good in the Era of Social Technologies:
-http://books.networkcultures.org/unlikeusreader/chapter/chapter-1/
+* Bernard Stiegler (2014)  _The Most Precious Good in the Era of Social Technologies_ http://books.networkcultures.org/unlikeusreader/chapter/chapter-1/
 
-Yuk Hui and Harry Halpin 
-Collective Individuation:
-http://www.iri.centrepompidou.fr/wp-content/uploads/2011/02/Hui_Halpin_Collective-Individuation.pdf
+* Yuk Hui and Harry Halpin (2012)  _Collective Individuation: The Future of the Social Web_ http://www.iri.centrepompidou.fr/wp-content/uploads/2011/02/Hui_Halpin_Collective-Individuation.pdf
 
 ## Case studies:
 
-Whitten et al.
-Why Johnny Can't Encrypt
+* Whitten et al.  _Why Johnny Can't Encrypt_
 http://www.gaudior.net/alma/johnny.pdf
 
 ## Tech (introductory):
 
-Beginners Guide to PGP:
+* _Beginners Guide to PGP_
 http://www.bitcoinnotbombs.com/beginners-guide-to-pgp/
 
-LEAP: A next-generation client VPN and encrypted email provider
-Sparrow et al. 
+* Sparrow et al. (2015) _LEAP: A next-generation client VPN and encrypted email provider_
 http://satsymposium.org/papers/leap.pdf
 
 ## Secure Addressbook: 
@@ -35,7 +27,6 @@ http://satsymposium.org/papers/leap.pdf
 A Critical Look at Decentralized Personal Data Architectures:
 http://arxiv.org/pdf/1202.4503v1.pdf
 
-CONIKS:
 CONIKS: Bringing Key Transparency to End Users
 https://www.usenix.org/system/files/conference/usenixsecurity15/sec15-paper-melara.pdf
 
