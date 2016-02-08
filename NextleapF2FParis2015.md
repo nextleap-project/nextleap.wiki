@@ -2,6 +2,10 @@
 
 *At* **INRIA** *2 rue Simone Iff, 75012 Paris, France*
 
+##Attendees:##
+
++ Harry Reeves Halpin (INRIA)
+
 ##Day 1##
 
 + **9:30 AM - 10:30** AM Introductions and current research
@@ -25,7 +29,3 @@
 + **4:30-5:00** Break
 + **5:00-6:00** Net Rights, Dissemination Plans and Policy/Philosophy *Harry and Paul-Emile, with Advisory Board invited*
 + **6:00-6:30** Next steps 
-
-##Attendees:##
-
-+ Harry Reeves Halpin (INRIA)
