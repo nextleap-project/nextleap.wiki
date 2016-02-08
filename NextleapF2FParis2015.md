@@ -2,7 +2,11 @@
 
 *At* **INRIA** *2 rue Simone Iff, 75012 Paris, France*
 
+Room C434. 
+
 ##Attendees:##
+
+Please add name and organization. A national ID or passport with matching name will be required to enter INRIA.
 
 + Harry Reeves Halpin (INRIA)
 
