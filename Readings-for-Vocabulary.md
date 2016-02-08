@@ -1,0 +1,61 @@
+These readings are listed by discipline and are typically listed from 'least technical' to 'most technical'. We do not expect everyone to be able to understand each other's discipline in depth. For example, we would neither expect a philosopher to follow the formal proofs nor a computer scientist to necessarily to follow terms from Plato's diaologues. Nonetheless, we hope we can all get at least a working familiarity with the key readings from other partners and develop a common vocabulary. 
+
+
+## Philosophy and Politics:
+
+Tim Berners-Lee and Edward Snowden
+Here's how we take back the Internet
+ttps://www.ted.com/talks/edward_snowden_here_s_how_we_take_back_the_internet
+
+Bernard Stiegler
+The Most Precious Good in the Era of Social Technologies:
+http://books.networkcultures.org/unlikeusreader/chapter/chapter-1/
+
+Yuk Hui and Harry Halpin 
+Collective Individuation:
+http://www.iri.centrepompidou.fr/wp-content/uploads/2011/02/Hui_Halpin_Collective-Individuation.pdf
+
+## Case studies:
+
+Whitten et al.
+Why Johnny Can't Encrypt
+http://www.gaudior.net/alma/johnny.pdf
+
+## Tech (introductory):
+
+Beginners Guide to PGP:
+http://www.bitcoinnotbombs.com/beginners-guide-to-pgp/
+
+LEAP: A next-generation client VPN and encrypted email provider
+Sparrow et al. 
+http://satsymposium.org/papers/leap.pdf
+
+## Secure Addressbook: 
+
+A Critical Look at Decentralized Personal Data Architectures:
+http://arxiv.org/pdf/1202.4503v1.pdf
+
+CONIKS:
+CONIKS: Bringing Key Transparency to End Users
+https://www.usenix.org/system/files/conference/usenixsecurity15/sec15-paper-melara.pdf
+
+Drac:
+An Architecture for Anonymous Low-Volume Communications:
+http://freehaven.net/anonbib/papers/pets2010/p12-danezis.pdf
+
+DP5:
+DP5: A Private Presence Service
+http://www0.cs.ucl.ac.uk/staff/G.Danezis/papers/popets15-dp5.pdf
+
+## Secure Messaging
+TextSecure:
+How Secure is TextSecure
+Frosch et al. 2014
+https://eprint.iacr.org/2014/904.pdf?ref=driverlayer.com/web
+
+SOK: Secure Messaging
+Unger et al.
+http://cacr.uwaterloo.ca/techreports/2015/cacr2015-02.pdf
+
+NP1Sec:
+https://learn.equalit.ie/wiki/Np1sec
