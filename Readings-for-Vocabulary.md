@@ -9,7 +9,7 @@ These readings are listed by discipline and are typically listed from 'least tec
 
 * Yuk Hui and Harry Halpin (2012)  _Collective Individuation: The Future of the Social Web_ http://www.iri.centrepompidou.fr/wp-content/uploads/2011/02/Hui_Halpin_Collective-Individuation.pdf
 
-## Case studies:
+## Sociology, Ethnography, and User Case studies:
 
 * Whitten et al.  _Why Johnny Can't Encrypt_
 http://www.gaudior.net/alma/johnny.pdf
@@ -24,29 +24,21 @@ http://satsymposium.org/papers/leap.pdf
 
 ## Secure Addressbook: 
 
-A Critical Look at Decentralized Personal Data Architectures:
-http://arxiv.org/pdf/1202.4503v1.pdf
+* Nissenbaum et al. _A Critical Look at Decentralized Personal Data Architectures_ http://arxiv.org/pdf/1202.4503v1.pdf
 
-CONIKS: Bringing Key Transparency to End Users
+* Melara et al. (2015) _CONIKS: Bringing Key Transparency to End Users_
 https://www.usenix.org/system/files/conference/usenixsecurity15/sec15-paper-melara.pdf
 
-Drac:
-An Architecture for Anonymous Low-Volume Communications:
+* Troncoso et al. _Drac: An Architecture for Anonymous Low-Volume Communications_
 http://freehaven.net/anonbib/papers/pets2010/p12-danezis.pdf
 
-DP5:
-DP5: A Private Presence Service
+* Borisov et al. (2015) _DP5: A Private Presence Service_
 http://www0.cs.ucl.ac.uk/staff/G.Danezis/papers/popets15-dp5.pdf
 
 ## Secure Messaging
-TextSecure:
-How Secure is TextSecure
-Frosch et al. 2014
-https://eprint.iacr.org/2014/904.pdf?ref=driverlayer.com/web
 
-SOK: Secure Messaging
-Unger et al.
-http://cacr.uwaterloo.ca/techreports/2015/cacr2015-02.pdf
+* Frosch et al. (2014) _How Secure is TextSecure?_ https://eprint.iacr.org/2014/904.pdf
 
-NP1Sec:
-https://learn.equalit.ie/wiki/Np1sec
+* Unger et al. (2015) _SOK: Secure Messaging_ http://cacr.uwaterloo.ca/techreports/2015/cacr2015-02.pdf
+
+* _NP1Sec_ https://learn.equalit.ie/wiki/Np1sec
