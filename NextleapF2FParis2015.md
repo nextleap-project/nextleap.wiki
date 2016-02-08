@@ -26,3 +26,6 @@
 + **5:00-6:00** Net Rights, Dissemination Plans and Policy/Philosophy *Harry and Paul-Emile, with Advisory Board invited*
 + **6:00-6:30** Next steps 
 
+##Attendees:##
+
++ Harry Reeves Halpin (INRIA)
