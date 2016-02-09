@@ -8,7 +8,13 @@ Room C434.
 
 Please add name and organization. A national ID or passport with matching name will be required to enter INRIA.
 
++ Slim Amamou (Alixsys)
++ Renata Avila (Web Foundation)
++ Karthik Bhargavan (INRIA) 
++ Bruno Blanchet (INRIA)
 + Harry Reeves Halpin (INRIA)
++ Nadim Kobessi (INRIA)
+
 
 ##Day 1##
 
