@@ -31,4 +31,4 @@ Please add name and organization. A national ID or passport with matching name w
 + **12:30 - 1:30** Lunch
 + **1:30-2:30** Coding and Community-Building *Holger*
 + **2:30-3:00** Break
-+ **3:00-4:30** Net Rights, Dissemination Plans and Policy/Philosophy *Harry and Paul-Emile, with Advisory Board invited*
++ **3:00-4:30** Net Rights, Dissemination Plans and Policy/Philosophy *Renata and Slim (Advisory Board)*
