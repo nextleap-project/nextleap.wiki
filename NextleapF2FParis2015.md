@@ -9,6 +9,7 @@ Room C434.
 Please add name and organization. A national ID or passport with matching name will be required to enter INRIA.
 
 + Harry Reeves Halpin (INRIA)
++ Carmela Gonzalez Troncoso (IMDEA Software)
 
 ##Day 1##
 
