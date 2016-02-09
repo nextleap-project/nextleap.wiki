@@ -10,7 +10,7 @@ Please add name and organization. A national ID or passport with matching name w
 
 + Harry Reeves Halpin (INRIA)
 + Carmela Gonzalez Troncoso (IMDEA Software)
-+ Francesca Musiani (CNRS, ISCC
++ Francesca Musiani (CNRS, ISCC)
 
 ##Day 1##
 
