@@ -22,6 +22,8 @@ http://www.bitcoinnotbombs.com/beginners-guide-to-pgp/
 * Sparrow et al. (2015) _LEAP: A next-generation client VPN and encrypted email provider_
 http://satsymposium.org/papers/leap.pdf
 
+* Tschantz et al. (2016) SoK: Towards Grounding Censorship Circumvention in Empiricism  https://www.eecs.berkeley.edu/~sa499/papers/oakland2016.pdf
+
 ## Secure Addressbook: 
 
 * Nissenbaum et al. _A Critical Look at Decentralized Personal Data Architectures_ http://arxiv.org/pdf/1202.4503v1.pdf
