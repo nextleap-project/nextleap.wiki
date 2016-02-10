@@ -8,4 +8,5 @@ Please add all events you plan to attend or have attended due to NEXTLEAP
 [NextleapF2FParis2015](NextleapF2FParis2015)
 
 **ATTENDED**
-* Computers, Privacy and Data Protection, Brussels 27-29 January 2016. Carmela Troncoso, panelist. Panel:_ Enhancing Privacy and Security through technological innovation_ organized by European Commission (DG Connect), Talk: "Seeing Privacy Enhancing Technologies as Business Enabling Technologies"
+* Computers, Privacy and Data Protection, Brussels 27-29 January 2016. http://www.cpdpconferences.org/
+Carmela Troncoso, panelist. Panel: _Enhancing Privacy and Security through technological innovation_ organized by European Commission (DG Connect), Talk: "Seeing Privacy Enhancing Technologies as Business Enabling Technologies"
