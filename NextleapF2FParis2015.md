@@ -8,7 +8,9 @@ Room C434.
 
 Please add name and organization. A national ID or passport with matching name will be required to enter INRIA.
 
-+ Harry Reeves Halpin (INRIA)
++ Renata Avila (Web Foundation)
++ Bernard Benhamou (Institute of Digital Sovereignty)
++ Harry Reeves Halpin (INRIA/W3C)
 + Carmela Gonzalez Troncoso (IMDEA Software)
 + Francesca Musiani (CNRS, ISCC)
 + Marios Isaakidis (UCL)
