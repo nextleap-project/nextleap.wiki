@@ -12,6 +12,7 @@ Please add name and organization. A national ID or passport with matching name w
 + Carmela Gonzalez Troncoso (IMDEA Software)
 + Francesca Musiani (CNRS, ISCC)
 + Marios Isaakidis (UCL)
++ Kseniia Ermoshina (CSI)
 
 ##Day 1##
 
