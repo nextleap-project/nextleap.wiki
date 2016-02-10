@@ -15,6 +15,7 @@ Please add name and organization. A national ID or passport with matching name w
 + Francesca Musiani (CNRS, ISCC)
 + Marios Isaakidis (UCL)
 + Kseniia Ermoshina (CSI)
+- Vincent Puig (IRI) on Monday (Lunch on tuesday)
 
 ##Day 1##
 
