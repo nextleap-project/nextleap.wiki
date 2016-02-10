@@ -11,6 +11,17 @@ These readings are listed by discipline and are typically listed from 'least tec
 
 ## Sociology, Ethnography, and User Case studies:
 
+* Francesca Musiani, 2015, _Giants, Dwarfs and Decentralized Alternatives to Internet Services: an Issue of Internet Governance_, Westminster Papers in Communication and Culture, vol. 10, no 1, p. 81-94, special issue “The Internet and the Material Turn”. http://www.westminsterpapers.org/articles/10.16997/wpcc.214/
+
+* Francesca Musiani, 2015, _Practice, Plurality, Performativity and Plumbing: Internet Governance Research Meets Science and Technology Studies_, Science, Technology and Human Values, vol. 40, no 2, p. 272-286. http://sth.sagepub.com/content/40/2/272
+
+* Francesca Musiani, 2013, _Governance by algorithms_, Internet Policy Review, http://policyreview.info/articles/analysis/governance-algorithms
+(Note by Francesca: these are all articles from which I have drawn for the writing of the Abécédaire shared with the list, and vice-versa. Below are some references to stuff not by me, which is indeed essential reading ;))
+
+* Susan Leigh Star, _The Ethnography of Infrastructure_ http://bscw.wineme.fb5.uni-siegen.de/pub/nj_bscw.cgi/d759204/11_2_Star_EthnographyOfInfrastructure.pdf
+
+* Laura DeNardis, _Introduction to Protocol Politics_ https://mitp-web2.mit.edu/sites/default/files/titles/content/9780262042574_sch_0001.pdf
+
 * Whitten et al.  _Why Johnny Can't Encrypt_
 http://www.gaudior.net/alma/johnny.pdf
 
