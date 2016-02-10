@@ -31,7 +31,7 @@ Please add name and organization. A national ID or passport with matching name w
 
 + **9:30  - 10:30** Privacy-preserving contacts *George and Carmela*
 + **10:30 - 11:00** Break
-+ **11:00 - 12:30** Formal Modelling, Secure Messaging, and Simulation *Karthik, Nadim, and Bruno*
++ **11:00 - 12:30** Formal Modelling, Secure Messaging, and Simulation *Karthik*
 + **12:30 - 1:30** Lunch
 + **1:30-2:30** Coding and Community-Building *Holger*
 + **2:30-3:00** Break
