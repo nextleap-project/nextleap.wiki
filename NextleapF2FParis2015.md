@@ -13,6 +13,7 @@ Please add name and organization. A national ID or passport with matching name w
 + Harry Reeves Halpin (INRIA/W3C)
 + Carmela Gonzalez Troncoso (IMDEA Software)
 + Francesca Musiani (CNRS, ISCC)
++ George Danezis (UCL)
 + Marios Isaakidis (UCL)
 + Kseniia Ermoshina (CSI)
 - Vincent Puig (IRI) on Monday (Lunch on tuesday)
