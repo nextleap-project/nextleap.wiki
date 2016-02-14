@@ -20,6 +20,14 @@ These readings are listed by discipline and are typically listed from 'least tec
 
 * Susan Leigh Star, _The Ethnography of Infrastructure_ http://bscw.wineme.fb5.uni-siegen.de/pub/nj_bscw.cgi/d759204/11_2_Star_EthnographyOfInfrastructure.pdf
 
+* Adam Ierymenko, _I want to believe_ http://adamierymenko.com/decentralization-i-want-to-believe/
+  discussing from his several years of practical experiences with building P2P systems: 
+  "efficiency, security, decentralization, pick two."
+
+* Gene Youngblood _Secession from the broadcast (lecture)_ http://secessionfromthebroadcast.org/
+  discussing "the internet and the crisis of social control" from a critical media theorist 
+  perspective.
+
 * Laura DeNardis, _Introduction to Protocol Politics_ https://mitp-web2.mit.edu/sites/default/files/titles/content/9780262042574_sch_0001.pdf
 
 * Whitten et al.  _Why Johnny Can't Encrypt_
