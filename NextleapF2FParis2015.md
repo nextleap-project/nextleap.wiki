@@ -16,6 +16,7 @@ Please add name and organization. A national ID or passport with matching name w
 + George Danezis (UCL)
 + Marios Isaakidis (UCL)
 + Kseniia Ermoshina (CSI)
++ Holger Krekel (MER)
 - Vincent Puig (IRI) on Monday (Lunch on tuesday)
 
 ##Day 1##
@@ -37,6 +38,6 @@ Please add name and organization. A national ID or passport with matching name w
 + **10:30 - 11:00** Break
 + **11:00 - 12:30** Formal Modelling, Secure Messaging, and Simulation *Karthik*
 + **12:30 - 1:30** Lunch
-+ **1:30-2:30** Coding and Community-Building *Holger*
++ **1:30-2:30** Identifying communities to work with, Coding and Community-Building *Holger*
 + **2:30-3:00** Break
 + **3:00-4:30** Net Rights, Dissemination Plans and Policy/Philosophy *Renata and Slim (Advisory Board)*
