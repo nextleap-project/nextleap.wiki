@@ -4,7 +4,9 @@
 
 Room C434. 
 
-Note INRIA has moved from Place d'Italie.
+Note INRIA has moved from Place d'Italie. Here's what the new building looks like! It's the one on the left (white and pink), turn in the glass doors. It's right next to the railroad tracks from Gare de Lyon. The easiest walk is probably from Montgallet metro. 
+
+
 
 See here for further instructions: 
 http://www.inria.fr/en/centre/paris/overview/how-to-reach-us
