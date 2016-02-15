@@ -7,13 +7,10 @@ Room C434.
 
 Note INRIA has moved from Place d'Italie. Here's more directions as rue Simone Iff is not exactly well labelled. First, this is what the new building looks like! It's the one on the left (white and pink), turn in the glass doors.  
 
-!(http://www.ibiblio.org/hhalpin/homepage/images/inria-infront.jpg)
+![In front of INRIA building!](http://www.ibiblio.org/hhalpin/homepage/images/inria-infront.jpg)
 
-In front of building!
 
-!(http://www.ibiblio.org/hhalpin/homepage/images/inria-charolais.jpg)
-
-View from Rue du Charolais.
+![View from Rue du Charolais](http://www.ibiblio.org/hhalpin/homepage/images/inria-charolais.jpg)
 
 It's next to train tracks from Rue de Lyon. Closest metro is probably Montgallet (go straight past Hotel du Midi, yellow building), but Reuilly-Diderot and walking down Rue Erard also works. If walking down Rue Daumensil, its near the Lidl's and then turn on a short street to hit Rue du Charolais.
  
