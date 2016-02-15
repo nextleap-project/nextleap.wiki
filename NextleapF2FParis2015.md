@@ -4,13 +4,14 @@
 
 Room C434. 
 
+
 Note INRIA has moved from Place d'Italie. Here's more directions as rue Simone Iff is not exactly well labelled. First, this is what the new building looks like! It's the one on the left (white and pink), turn in the glass doors.  
 
-[http://www.ibiblio.org/hhalpin/homepage/images/inria-infront.jpg]. 
+!(http://www.ibiblio.org/hhalpin/homepage/images/inria-infront.jpg)
 
 In front of building!
 
-[http://www.ibiblio.org/hhalpin/homepage/images/inria-charolais.jpg]
+!(http://www.ibiblio.org/hhalpin/homepage/images/inria-charolais.jpg)
 
 View from Rue du Charolais.
 
