@@ -4,6 +4,15 @@
 
 Room C434. 
 
+Note INRIA has moved from Place d'Italie.
+
+See here for further instructions: 
+http://www.inria.fr/en/centre/paris/overview/how-to-reach-us
+
+Gare de Lyon - Ligne 1 et 14
+Dugommier - Ligne 6
+Montgallet - Ligne 8
+
 ##Attendees:##
 
 Please add name and organization. A national ID or passport with matching name will be required to enter INRIA.
