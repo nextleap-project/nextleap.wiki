@@ -33,6 +33,8 @@ These readings are listed by discipline and are typically listed from 'least tec
 * Whitten et al.  _Why Johnny Can't Encrypt_
 http://www.gaudior.net/alma/johnny.pdf
 
+* Francesca's PhD thesis: https://pastel.archives-ouvertes.fr/pastel-00795169
+
 ## Tech (introductory):
 
 * _Beginners Guide to PGP_
