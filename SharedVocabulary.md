@@ -1,7 +1,9 @@
 
 
 ***access control*** A security control ensuring that only authorised parties may perform actions, such as reading or writing resources. 
+
 ***accountability*** The property by which a misbehaving entity may be detected, and held to account or punished for its actions. 
+
 ***active disruption*** An attack that involves actively injecting malformed or other malicious information to violate the security properties of a system. 
 ***adversarial behaviour*** Behaviour, either active or passive, that aims to violate the security properties of the system. 
 ***adversary*** An entity that aims to violate the security properties or interrupt the operation of the system. 
