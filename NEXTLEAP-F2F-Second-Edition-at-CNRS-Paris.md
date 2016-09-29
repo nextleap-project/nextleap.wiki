@@ -41,13 +41,13 @@ Please add name and organization. A national ID or passport with matching name w
 
 ##Day 2##
 
-+ **9:30  - 10:30** Talk on Traffic Analysis *
-+ **10:30 - 11:00** Break
-+ **12:30 - 1:30**  Formal analysis of secure messaging *Nadim* 
-+ **1:30 - 2:30** Lunch
-+ **2:30-4:00** Secure-Address Book (Privacy-preserving OAuth, DP5) *George and Marios*
-+ **4:00-4:30** Break
-+ **4:30-6:30** In-line Keys *Holger, Azul, and Carmela* 
++ **10:00  - 11:00** Talk on Traffic Analysis at INRIA (Carmela Troncoso)* (2 Simone Iff, same venue has last meeting
++ **11:00 - 11:30** Break (return to CNRS if possible)
++ **11:30 - 12:30**  Formal analysis of secure messaging *Nadim* 
++ **12:30 - 1:30** Lunch
++ **1:30-3:00** Secure-Address Book (Privacy-preserving OAuth, DP5) *George and Marios*
++ **3:00-3:30** Break
++ **3:30-6:00** In-line Keys *Holger, Azul, and Carmela* 
 
 Option to continue on Wednesday. Please add name below if you want to do so:
 + Harry
