@@ -51,3 +51,4 @@ Please add name and organization. A national ID or passport with matching name w
 
 Option to continue on Wednesday. Please add name below if you want to do so:
 + Harry
++ Azul
