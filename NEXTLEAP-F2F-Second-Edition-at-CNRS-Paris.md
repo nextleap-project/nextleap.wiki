@@ -31,23 +31,23 @@ Please add name and organization. A national ID or passport with matching name w
 + **9:30 - 10:00** Introductions and go-around on resource/finances *Harry*
 + **10:00 - 10:30** Post-mortem on last deliverables *Harry*
 + **10:30 - 11:00** Break
-+ **11:00 - 12:30** Website, Education Plan, and 1st year Dissemination *Vincent and Yves-Marie*
++ **11:00 - 12:30** Website, Education Plan, and 1st year Dissemination *Vincent and Raphaele*
 + **12:30 - 1:30** Lunch *Optional Q&A in infrastructure*
-+ **1:30 - 3:00** Case studies and Ethics Advisor - *Francesca and Ksenia*
++ **1:30 - 3:00** Interdisciplinarity (Holger) 
 + **3:00 - 3:30** Break
-+ **3:30 - 5:00** Better meetings and telecons *Holger and Ksenia* 
-
++ **3:30 - 5:00** Case studies and Ethics Advisor - *Francesca and Ksenia*
++ **5:00 - 6:00** Better meetings and telecons *Holger and Ksenia* (Maybe Slack/Github integration with Nadim?)
 *Visit Centre Pompidou?* 
 
 ##Day 2##
 
-+ **10:00  - 11:00** Talk on Traffic Analysis at INRIA (Carmela Troncoso)* (2 Simone Iff, same venue has last meeting
-+ **11:00 - 11:30** Break (return to CNRS if possible)
-+ **11:30 - 12:30**  Formal analysis of secure messaging *Nadim* 
-+ **12:30 - 1:30** Lunch
-+ **1:30-3:00** Secure-Address Book (Privacy-preserving OAuth, DP5) *George and Marios*
-+ **3:00-3:30** Break
-+ **3:30-6:00** In-line Keys *Holger, Azul, and Carmela* 
++ **9:30 - 10:30** Open Problems and Problem Formulation Harry)
++ **11:00  - 12:00** Talk on Traffic Analysis at INRIA (Carmela Troncoso)* (2 Simone Iff, same venue has last meeting
++ **12:00 - 1:30**  Lunch (return to CNRS if possible)
++ **1:30 - 2:30**  Formal analysis of secure messaging *Nadim* 
++ **2:30 -3:30** Secure-Address Book (Privacy-preserving OAuth, DP5) *George and Marios*
++ **3:30-4:00** Break
++ **4:00-6:00** In-line Keys *Holger, Azul, and Carmela* 
 
 Option to continue on Wednesday. Please add name below if you want to do so:
 + Harry
