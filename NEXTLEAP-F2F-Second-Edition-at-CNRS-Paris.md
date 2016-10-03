@@ -28,15 +28,14 @@ Please add name and organization. A national ID or passport with matching name w
 
 ##Day 1##
 
-+ **9:30 - 10:00** Introductions and go-around on resource/finances *Harry*
-+ **10:00 - 10:30** Post-mortem on last deliverables *Harry*
++ **9:30 - 10:00** Introductions and go-around on resource/finances *Harry* (DONE) 
++ **10:00 - 10:30** Post-mortem on last deliverables *Harry* (DONE) 
 + **10:30 - 11:00** Break
-+ **11:00 - 12:30** Website, Education Plan, and 1st year Dissemination *Vincent and Raphaele*
++ **11:00 - 12:30** Website, Education Plan, and 1st year Dissemination *Vincent and Raphaele* (DONE) 
 + **12:30 - 1:30** Lunch *Optional Q&A in infrastructure*
-+ **1:30 - 3:00** Interdisciplinarity (Holger) 
++ **1:30 -  3:00** Case studies and Ethics Advisor - *Francesca and Ksenia*
 + **3:00 - 3:30** Break
-+ **3:30 - 5:00** Case studies and Ethics Advisor - *Francesca and Ksenia*
-+ **5:00 - 6:00** Better meetings and telecons *Holger and Ksenia* (Maybe Slack/Github integration with Nadim?)
++ **3:30 - 3:00** Interdisciplinarity and better meetings and telecons *Holger and Ksenia* (Maybe Slack/Github integration with Nadim?)
 *Visit Centre Pompidou?* 
 
 ##Day 2##
